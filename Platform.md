@@ -1,0 +1,1 @@
+The solution will be developed as an Android application using Java. The robot will be integrated using a robust communication protocol to ensure seamless interaction between the app and the robot.
