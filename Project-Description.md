@@ -1,0 +1,1 @@
+The Elder Care Robot Companion is an Android application connected to a robot designed to assist elderly patients at home. The application aims to enhance the quality of life for elderly individuals by monitoring their health, providing medication reminders, assisting in emergencies, and offering companionship to reduce loneliness.
